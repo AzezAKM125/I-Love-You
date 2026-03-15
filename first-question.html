@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السؤال الأول</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>السؤال الأول</h1>
+<p class="question">هل متندمة على أول لحظة حبيتيني بيها؟</p>
+        <div class="buttons">
+            <button class="btn yes">اي ندمانة</button>
+            <button class="btn no">لا ما ندمانة على حبك أبد</button>
+        </div>
+        <div id="response2" class="response"></div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const yesBtn = document.querySelector('.yes');
+            const noBtn = document.querySelector('.no');
+            const response = document.getElementById('response2');
+
+            yesBtn.addEventListener('click', () => {
+                response.textContent = 'اوكي';
+                response.classList.add('show');
+                setTimeout(() => {
+                    window.location.href = 'outside-first-question.html';
+                }, 1500);
+            });
+
+            noBtn.addEventListener('click', () => {
+                response.textContent = '';
+                response.classList.add('show');
+                setTimeout(() => {
+                    window.location.href = 'second-question.html';
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>

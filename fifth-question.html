@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السؤال الخامس</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>السؤال الخامس</h1>
+        <p class="question">شنو اكثر موقف صار بيناتنا ضحكج انو متنا من الضحك</p>
+        <div class="buttons">
+            <button class="btn yes">اكتبي الموقف</button>
+        </div>
+        <div class="form-group">
+            <input type="text" id="momentInput" placeholder="الموقف الحلو..." class="input-field">
+            <button id="submit5" class="btn no">أرسل</button>
+        </div>
+        <div id="response7" class="response"></div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const submit5 = document.getElementById('submit5');
+            const momentInput = document.getElementById('momentInput');
+
+            submit5.addEventListener('click', () => {
+                const moment = momentInput.value.trim();
+                const response7 = document.getElementById('response7');
+                if (moment) {
+                    response7.innerHTML = ``;
+                    response7.classList.add('show');
+                    setTimeout(() => {
+                        window.location.href = 'envelope.html';
+                    }, 3000);
+                } else {
+                    response7.textContent = 'اكتبي الموقف حبوبي';
+                    response7.classList.add('show');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+

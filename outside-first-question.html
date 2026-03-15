@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السؤال الخارجي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>السؤال الخارجي</h1>
+        <p class="question">ليش ندمتي على اول لحضة حبيتيني بيها؟</p>
+        <div class="buttons">
+            <button class="btn yes">جنت انت الشخص الغلط</button>
+            <button class="btn no">انت الشخص الصح بس ما مناسب الي</button>
+        </div>
+        <div id="response4" class="response"></div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const yesBtn = document.querySelector('.yes');
+            const noBtn = document.querySelector('.no');
+            const response = document.getElementById('response4');
+
+            yesBtn.addEventListener('click', () => {
+                setTimeout(() => {
+                    window.location.href = 'second-question.html';
+                }, 500);
+            });
+
+            noBtn.addEventListener('click', () => {
+                setTimeout(() => {
+                    window.location.href = 'second-question.html';
+                }, 500);
+            });
+        });
+    </script>
+</body>
+</html>

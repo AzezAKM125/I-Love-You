@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السؤال الرابع</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>السؤال الرابع</h1>
+        <p class="question">شنو اكثر مكان بالعالم لمن تشوفي تتذكرين ذكريات حلوة تجمعنا سوة</p>
+        <div class="buttons">
+            <button class="btn yes">اكتبي المكان</button>
+        </div>
+        <div class="form-group">
+            <input type="text" id="placeInput" placeholder="المكان اللي يذكرك بذكرياتنا..." class="input-field">
+            <button id="submit4" class="btn no">أرسل</button>
+        </div>
+        <div id="response6" class="response"></div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const submit4 = document.getElementById('submit4');
+            const placeInput = document.getElementById('placeInput');
+
+            submit4.addEventListener('click', () => {
+                const place = placeInput.value.trim();
+                const response6 = document.getElementById('response6');
+                if (place) {
+                    response6.innerHTML = ``;
+                    response6.classList.add('show');
+                    setTimeout(() => {
+                        window.location.href = 'fifth-question.html';
+                    }, 2500);
+                } else {
+                    response6.textContent = 'اكتبي المكان حبوبي💋';
+                    response6.classList.add('show');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
